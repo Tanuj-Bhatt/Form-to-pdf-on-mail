@@ -1,7 +1,7 @@
 // ============================================================================
 // CONFIGURATION: Set the single fixed recipient email (or FormSubmit token)
 // ============================================================================
-const RECIPIENT_EMAIL = "tanujbhatt.work@gmail.com";
+const RECIPIENT_EMAIL = "niyatitrivedi@sukhmaagroup.com";
 
 // Form definition matching https://sukhmaagroupofcompanies.netlify.app
 // Field tuple: [label, type ("t" text, "d" date, "a" textarea, "e" email, or string[] options), required (1 or 0)]
@@ -139,14 +139,14 @@ function renderForm() {
       </p>
       <div class="uploads">
         ${DOCUMENT_GROUPS.map(
-          (groupLabel, i) => `
+    (groupLabel, i) => `
             <label class="up">
               <span class="up-label">${escapeHtml(groupLabel)} <em>*</em></span>
               <input type="file" id="d${i}" accept="application/pdf,image/jpeg,image/png" multiple required>
               <span class="up-hint" id="h${i}">No files selected</span>
             </label>
           `
-        ).join("")}
+  ).join("")}
       </div>
       <div class="size-meter" id="size-meter">Total attachment size: 0 KB / 9 MB</div>
     </section>
